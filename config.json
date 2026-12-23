@@ -1,0 +1,38 @@
+{
+  "botDisplayName": "TeleGrab Media Bot",
+  "botUsername": "telegrab_media_bot",
+  "language": "bilingual",
+  "welcomeMessage": "আসসালামু আলাইকুম! যেকোনো ভিডিও বা অডিও লিংক পেস্ট করুন — আমি MP4 ভিডিও বা MP3 অডিও হিসেবে ডাউনলোড করে দেব।\n\nPaste any public video or audio link to download it as MP4 or MP3.",
+  "helpMessage": "ব্যবহার বিধি / How to use:\n1. যেকোনো সাপোর্টেড লিংক পাঠান (YouTube, TikTok, Instagram, Facebook, X, SoundCloud, Vimeo বা সরাসরি MP4/MP3 লিংক)।\n2. বাটন থেকে ভিডিও কোয়ালিটি (MP4) অথবা অডিও বিটরেট (MP3) সিলেক্ট করুন।\n3. ফাইল প্রস্তুত হলে সরাসরি এখানেই পেয়ে যাবেন।",
+  "processingMessage": "লিংক প্রসেস হচ্ছে, একটু অপেক্ষা করুন... / Processing your link...",
+  "unsupportedMessage": "দুঃখিত, এই লিংকটি এখন সাপোর্ট করা হচ্ছে না। অন্য একটি পাবলিক লিংক চেষ্টা করুন।",
+  "sizeLimitMessage": "ফাইলটি Telegram-এর সাইজ লিমিটের চেয়ে বড়। ছোট কোয়ালিটি (যেমন 480p) অথবা MP3 নির্বাচন করুন।",
+  "enabledVideoQualities": [
+    "1080p",
+    "720p",
+    "480p"
+  ],
+  "enabledAudioBitrates": [
+    "320",
+    "192",
+    "128"
+  ],
+  "defaultAudioBitrate": "192",
+  "maxFileSizeMb": 50,
+  "rateLimitPerMinute": 60,
+  "allowedPlatforms": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook",
+    "x",
+    "soundcloud",
+    "vimeo",
+    "direct"
+  ],
+  "allowGenericLinks": true,
+  "includeAudioMetadata": true,
+  "deleteTempFilesImmediately": true,
+  "adminOnlyMode": false,
+  "allowedUserIds": []
+}

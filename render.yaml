@@ -1,0 +1,10 @@
+services:
+  - type: worker
+    name: telegrab-media-bot-python
+    env: docker
+    plan: free
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TERABOX_RESOLVER_URL
+        sync: false
